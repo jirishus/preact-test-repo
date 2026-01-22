@@ -1,4 +1,4 @@
-# `create-preact`
+# `create-preact` Project
 
 <h2 align="center">
   <img height="256" width="256" src="./src/assets/preact.svg">
